@@ -2,30 +2,32 @@ import Link from 'next/link'
 
 export default function Hero() {
   return (
-    <section className="section-padding bg-gradient-to-br from-primary to-primary-dark text-white">
+    <section className="min-h-screen flex items-center justify-center bg-zinc-50">
       <div className="container-custom">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-balance">
-            Copywriter Who Codes
+        <div className="max-w-4xl mx-auto text-center px-4">
+          <h1 className="text-6xl md:text-7xl font-serif font-light mb-8 text-zinc-900 tracking-tight leading-[1.1]">
+            Copywriter<br />Who Codes
           </h1>
-          <p className="text-xl md:text-2xl mb-4 text-white/90 text-balance">
-            I write copy that converts—3x faster than most copywriters.
+          <div className="w-16 h-px bg-accent mx-auto mb-8" />
+          <p className="text-xl md:text-2xl text-zinc-600 mb-6 max-w-2xl mx-auto leading-relaxed">
+            I write direct-response copy that converts visitors into customers—and deliver it faster than you're used to.
           </p>
-          <p className="text-lg md:text-xl mb-8 text-white/80 max-w-2xl mx-auto">
-            How? I built tools that automate the grunt work, so I focus on strategy and results.
+          <p className="text-base md:text-lg text-zinc-500 mb-12 max-w-xl mx-auto leading-relaxed">
+            I coded an AI tool that handles first drafts. I focus on strategy and conversion.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Link
-              href="#work"
-              className="bg-white text-primary hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold transition-all duration-300 hover:-translate-y-0.5"
+              href="#what-i-write"
+              className="px-10 py-4 border border-zinc-900 text-zinc-900 font-medium hover:bg-zinc-900 hover:text-white transition-all text-center"
             >
-              View My Work ↓
+              View Work
             </Link>
             <Link
               href="#contact"
-              className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold transition-all duration-300"
+              className="px-10 py-4 text-accent font-medium hover:text-accent-dark transition-colors text-center inline-flex items-center justify-center gap-2"
             >
               Get in Touch
+              <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
             </Link>
           </div>
         </div>

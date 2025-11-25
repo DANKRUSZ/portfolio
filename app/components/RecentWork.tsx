@@ -12,7 +12,7 @@ export default function RecentWork() {
       type: 'Email Sequence',
       client: 'DevTools Company (Spec Work)',
       brief: '5-email onboarding sequence for trial users',
-      excerpt: 'Subject: Your DevHub account is ready 🚀\n\nWelcome to DevHub. You're now using the same tool that 2,400+ developers trust to stay organized...',
+      excerpt: "Subject: Your DevHub account is ready 🚀\n\nWelcome to DevHub. You're now using the same tool that 2,400+ developers trust to stay organized...",
     },
     {
       type: 'Facebook Ad',
@@ -23,47 +23,42 @@ export default function RecentWork() {
   ]
 
   return (
-    <section className="section-padding bg-bg-main">
+    <section className="section-padding bg-zinc-50">
       <div className="container-custom">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-4">
-          📊 Recent Work
+        <h2 className="text-5xl md:text-6xl font-serif font-light text-center mb-4 text-zinc-900">
+          Recent Work
         </h2>
-        <p className="text-xl text-center text-text-medium mb-12">
+        <div className="accent-line mb-16" />
+        <p className="text-xl text-center text-zinc-600 mb-20 max-w-2xl mx-auto leading-relaxed">
           Here are a few examples of my copywriting
         </p>
 
-        <div className="max-w-4xl mx-auto space-y-8 mb-12">
+        <div className="max-w-4xl mx-auto space-y-8 mb-16">
           {samples.map((sample, index) => (
-            <div key={index} className="card bg-white">
-              <div className="flex flex-col md:flex-row md:items-start gap-4 mb-4">
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold text-primary mb-1">{sample.type}</h3>
-                  <p className="text-sm text-text-medium mb-2">
-                    <strong>Client:</strong> {sample.client}
-                  </p>
-                  <p className="text-sm text-text-medium">
-                    <strong>Brief:</strong> {sample.brief}
-                  </p>
-                </div>
+            <div key={index} className="card">
+              <div className="mb-6">
+                <h3 className="text-xl font-medium text-zinc-900 mb-2">{sample.type}</h3>
+                <p className="text-sm text-zinc-500 mb-1">
+                  <span className="font-medium">Client:</span> {sample.client}
+                </p>
+                <p className="text-sm text-zinc-500">
+                  <span className="font-medium">Brief:</span> {sample.brief}
+                </p>
               </div>
-
-              <div className="bg-bg-main p-6 rounded-lg border-l-4 border-primary">
-                <pre className="whitespace-pre-wrap font-sans text-text-dark">
+              <div className="bg-zinc-50 p-6 border-l border-accent">
+                <pre className="whitespace-pre-wrap font-sans text-zinc-700 text-sm leading-relaxed">
                   {sample.excerpt}
                 </pre>
-              </div>
-
-              <div className="mt-4 flex gap-4">
-                <button className="text-primary font-semibold hover:underline">
-                  📋 Copy Full Text
-                </button>
               </div>
             </div>
           ))}
         </div>
 
         <div className="text-center">
-          <Link href="/portfolio" className="btn-primary inline-block">
+          <Link 
+            href="/portfolio" 
+            className="inline-block px-10 py-4 border border-zinc-900 text-zinc-900 font-medium hover:bg-zinc-900 hover:text-white transition-all"
+          >
             View Full Portfolio →
           </Link>
         </div>
